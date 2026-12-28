@@ -1,8 +1,10 @@
 node_modules/
 .env
 .env.local
+.env.production
 *.log
 dist/
 build/
 .idea/
 .DS_Store
+.neon
